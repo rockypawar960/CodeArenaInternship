@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rocky Pawar | Java Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Rocky Pawar home">
+        <span class="logo-mark">RP</span>
+        <span class="logo-text">Rocky Pawar</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-tagline">Aspiring Java Developer</p>
+          <h1>Hello, I’m <span>Rocky Pawar</span></h1>
+          <p class="hero-subtitle">
+            Java Developer with Master of Computer Application. Aspiring Java
+            developer with a strong foundation in object-oriented programming
+            and back-end development. Seeking opportunities to apply
+            problem‑solving skills and contribute to meaningful software
+            projects in a collaborative team environment.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#" class="btn btn-outline" aria-label="Download CV">
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="false">
+            <img
+            src="images/rockyphoto.jpg"
+            alt="Portrait of Rocky Pawar"
+            class="hero-photo"
+            />
+            <div class="hero-badge">
+                <span class="badge-number">MCA</span>
+                <span class="badge-text">Top 5% of batch</span>
+            </div>
+            <div class="hero-shape hero-shape-1"></div>
+            <div class="hero-shape hero-shape-2"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <h2>About Me</h2>
+          <p>
+            I am a fresher Java developer with a strong focus on building
+            clean, reliable back-end systems and learning modern tools used in
+            production environments.
+          </p>
+          <p>
+            I enjoy turning complex problems into simple, maintainable
+            solutions and continuously improving my skills through hands-on
+            projects.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Education</h3>
+          <p class="about-degree">
+            Master of Computer Application (MCA)
+          </p>
+          <p class="about-school">
+            Lakshmi Narain College of Technology
+          </p>
+          <p class="about-detail">
+            Among the top 5% of the batch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Skills & Tools</h2>
+          <p>Technologies and platforms used in my projects.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Technical Skills</h3>
+            <ul class="pill-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>JDBC</li>
+              <li>REST API</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Tools & Platforms</h3>
+            <ul class="pill-list">
+              <li>AWS S3</li>
+              <li>AWS Athena</li>
+              <li>AWS EC2</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>What I’m Focusing On</h3>
+            <p>
+              Building robust back-end services, designing relational database
+              schemas, and deploying applications to cloud environments using
+              industry-standard tools.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Projects</h2>
+          <p>Practical work that demonstrates my abilities.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-header">
+              <h3>Library Management System</h3>
+              <span class="project-type">Console Application</span>
+            </div>
+            <p>
+              A command-line application to manage books, students, and the
+              complete issue/return workflow for a small library.
+            </p>
+            <ul class="project-list">
+              <li>
+                Implemented full CRUD operations for books and students using
+                JDBC.
+              </li>
+              <li>
+                Connected to a MySQL database for persistent storage and
+                reporting.
+              </li>
+              <li>
+                Integrated email notification logic for overdue books after
+                15 days.
+              </li>
+            </ul>
+            <p class="project-tech">
+              Tech stack: Java, MySQL, JDBC
+            </p>
+            <div class="project-links">
+              <a href="#" class="link-muted">GitHub (coming soon)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>
+            Use this form to send a message. Contact details are not displayed
+            publicly and can be configured later.
+          </p>
+        </div>
+
+        <form
+          class="contact-form"
+          novalidate
+          aria-label="Contact form"
+        >
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              required
+              aria-required="true"
+            />
+            <span class="field-hint">Required</span>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              aria-required="true"
+            />
+            <span class="field-hint">Required, must be a valid email</span>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              required
+              aria-required="true"
+            ></textarea>
+            <span class="field-hint">Required</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Rocky Pawar. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#" aria-label="GitHub profile link">GitHub</a></li>
+        <li><a href="#" aria-label="LinkedIn profile link">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Minimal, no external JS. Small script-free hamburger behavior with CSS. -->
+</body>
+</html>
